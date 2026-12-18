@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10130f">
+  <meta name="description" content="A home for lightweight World of Warcraft addons by Blizky.">
+  <title>Blizky Addons</title>
+  <style>
+    :root{color-scheme:dark;--bg:#10130f;--panel:#191e18;--panel2:#20271f;--line:#303a2d;--text:#f0f0e8;--muted:#a4ad9d;--green:#a8ff5a;--gold:#e8c879}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#33442a 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{height:76px;border-bottom:1px solid #ffffff12;display:flex;align-items:center}
+    .nav{display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:.04em;font-size:1.15rem}.brand span{color:var(--green)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.9rem}.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--green)}
+    .hero{padding:94px 0 76px;max-width:760px}.eyebrow{color:var(--green);font-size:.76rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:.99;letter-spacing:-.065em;margin:18px 0 24px}.hero h1 em{font-style:normal;color:var(--green)}.hero p{max-width:590px;color:var(--muted);font-size:1.1rem;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:750;font-size:.92rem;border:1px solid var(--line)}.btn.primary{background:var(--green);color:#14200d;border-color:var(--green)}.btn.secondary{background:#ffffff08}.btn:hover{transform:translateY(-1px)}
+    .section{padding:26px 0 80px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.section h2{font-size:1.65rem;letter-spacing:-.035em;margin:0}.section-head p{color:var(--muted);margin:5px 0 0;font-size:.92rem}
+    .empty{border:1px dashed #46513f;border-radius:14px;padding:44px 28px;text-align:center;background:linear-gradient(135deg,#1a2118,#141914)}.empty-mark{width:54px;height:54px;margin:0 auto 16px;border-radius:14px;background:#a8ff5a16;color:var(--green);display:grid;place-items:center;font-size:1.6rem}.empty h3{margin:0 0 8px;font-size:1.2rem}.empty p{margin:0 auto 20px;max-width:480px;color:var(--muted)}.small{font-size:.83rem;color:var(--muted)}
+    .addon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.addon{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.addon .tag{font-size:.7rem;color:var(--green);text-transform:uppercase;letter-spacing:.12em;font-weight:800}.addon h3{margin:8px 0 6px}.addon p{color:var(--muted);margin:0 0 16px;font-size:.92rem}.addon a{font-weight:750;color:var(--green);text-decoration:none}
+    .how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.step{padding:20px;border-radius:10px;background:var(--panel);border:1px solid var(--line)}.step b{color:var(--gold);font-size:.78rem;letter-spacing:.12em}.step h3{margin:8px 0 5px;font-size:1rem}.step p{margin:0;color:var(--muted);font-size:.88rem}
+    footer{border-top:1px solid #ffffff12;padding:26px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer a{color:var(--green);text-decoration:none}
+    @media(max-width:650px){.hero{padding:70px 0 55px}.navlinks{gap:13px;font-size:.8rem}.how{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="#" aria-label="Blizky Addons home" style="text-decoration:none">BLIZKY<span>.</span></a><nav class="navlinks"><a href="#addons">Addons</a><a href="#install">How to install</a><a href="https://github.com/Blizky/Blizky">GitHub</a></nav></div></header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">World of Warcraft · Addon collection</div>
+      <h1>Make your time<br>in Azeroth <em>better.</em></h1>
+      <p>Small, practical World of Warcraft addons built to make the game feel a little more your own. Browse the projects, check compatibility, and grab the latest release.</p>
+      <div class="actions"><a class="btn primary" href="#addons">Explore addons <span aria-hidden="true">&nbsp;↘</span></a><a class="btn secondary" href="https://github.com/Blizky/Blizky">View source on GitHub ↗</a></div>
+    </section>
+    <section class="section" id="addons">
+      <div class="section-head"><div><div class="eyebrow">The collection</div><h2>Available addons</h2><p>Downloads and project notes live with each addon.</p></div><span class="small">By Blizky</span></div>
+      <div id="addon-list" class="addon-grid">
+        <div class="empty" style="grid-column:1/-1"><div class="empty-mark" aria-hidden="true">✦</div><h3>The first addon is on its way.</h3><p>This page is ready. Add an addon entry to the collection to show its description, supported game version, and download link here.</p><a class="btn secondary" href="https://github.com/Blizky/Blizky">Follow the repository ↗</a></div>
+      </div>
+    </section>
+    <section class="section" id="install">
+      <div class="eyebrow">Getting started</div><h2>Install in three steps</h2>
+      <div class="how">
+        <article class="step"><b>01 / DOWNLOAD</b><h3>Get the addon</h3><p>Open an addon’s release page and download its ZIP file.</p></article>
+        <article class="step"><b>02 / EXTRACT</b><h3>Place the folder</h3><p>Extract it into <code>World of Warcraft/_retail_/Interface/AddOns</code> (or the matching game version folder).</p></article>
+        <article class="step"><b>03 / ENABLE</b><h3>Log in and play</h3><p>Enable the addon from the character-select AddOns menu. Check “Load out of date AddOns” only if needed.</p></article>
+      </div>
+      <p class="small" style="margin-top:16px">Some addons may target a specific WoW version. Always check the compatibility note on the addon’s release page.</p>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Blizky · Made for Azeroth.</span><span>Open source projects on <a href="https://github.com/Blizky/Blizky">GitHub</a>.</span></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
